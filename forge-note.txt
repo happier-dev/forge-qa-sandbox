@@ -1,2 +1,3 @@
-Another note.
+A note on the base.
+From the base branch.
 From the second branch.
